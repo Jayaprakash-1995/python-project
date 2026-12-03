@@ -1,2 +1,2 @@
-str =input("enter a values")
-print(str)
+name = "jaya prakash"
+age = 31
