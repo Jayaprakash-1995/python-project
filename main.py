@@ -87,7 +87,7 @@ name =input("Enter student name: ") # ask the user for their name
 english = int(input("Enter English marks: ")) # ask the user for their English marks
 maths = int(input("Enter Maths marks: ")) # ask the user for their Maths marks  
 science = int(input("Enter Science marks: ")) # ask the user for their Science marks
-total = english + maths + science # calculate the total marks
+total = english + maths + science # calculate the total mark
 average = total / 3 # calculate the average marks
 print("student name:",name)
 print("Total marks:",total) # print the total marks
