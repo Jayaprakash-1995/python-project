@@ -92,3 +92,47 @@ average = total / 3 # calculate the average marks
 print("student name:",name)
 print("Total marks:",total) # print the total marks
 print("Average marks:",average) # print the average marks   
+
+
+
+
+if __name__ == "__main__":
+    main()
+
+# example of a simple calculator 
+
+a = float(input("Enter a number: "))  # enter the first number
+b = float(input("Enter another number: ")) # enter the second number
+operator = input("Enter an operator (+, -, *, /): ") #operation to perform
+if operator == "+":  #operation to perform
+    print(a + b) #print the result of addition
+elif operator == "-": # when the operator is subtraction
+    print(a - b) 
+elif operator == "*":
+    print(a * b)
+elif operator == "/":
+        print(a / b)
+else:
+    print("Invalid operator.")
+
+    celsius = float(input("Enter temperature in Celsius: "))
+fahrenheit = (celsius * 9/5) + 32
+print("fahrenheit:", fahrenheit)
+
+
+number = int(input("Enter a number to check if it's even or odd: "))
+if number % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+import random
+secret = random.randint(1, 1000)
+guess = int(input("Guess a number between 1 and 1000: "))
+while guess != secret:
+    if guess < secret:
+        print("Too low. Try again.")
+    else:
+        print("Too high. Try again.")
+    guess = int(input("Your guess: "))  
+    print("You guessed it!")
